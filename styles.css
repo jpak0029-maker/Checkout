@@ -152,6 +152,26 @@ input,select{font:inherit;color:inherit}
 .card-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .card-grid .full{grid-column:1 / -1}
 
+.add-address{
+  display:inline-flex;align-items:center;gap:8px;
+  height:40px;padding:0 14px;
+  border:1px dashed var(--border-strong);border-radius:var(--radius);
+  background:#fff;color:var(--accent);font-size:14px;font-weight:500;
+  box-shadow:var(--shadow-sm);
+  transition:border-color .15s, background .15s, color .15s;
+}
+.add-address:hover{border-color:var(--accent);background:#f7f6ff;color:var(--accent-hover)}
+.add-address-icon{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:18px;height:18px;border-radius:50%;
+  background:var(--accent);color:#fff;font-weight:700;line-height:1;font-size:14px;
+}
+.add-address:hover .add-address-icon{background:var(--accent-hover)}
+
+.address-fields{display:flex;flex-direction:column;gap:0}
+.address-fields .card-grid{margin-bottom:0}
+.field .optional{color:var(--ink-faint);font-weight:400}
+
 .input-with-icons{position:relative}
 .input-with-icons input{padding-right:140px}
 .brand-icons{
